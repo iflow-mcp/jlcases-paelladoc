@@ -68,7 +68,6 @@ Repository = "https://github.com/jlcases/paelladoc"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/paelladoc"]
-force-include = {"src/paelladoc/taxonomies" = "paelladoc/taxonomies"}
 
 [tool.hatch.build.targets.sdist]
 include = [
