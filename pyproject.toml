@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "paelladoc"
+name = "iflow-mcp_jlcases_paelladoc"
 
 version = "0.3.7"
 
@@ -107,3 +107,6 @@ warn_redundant_casts = true
 warn_unused_ignores = true
 warn_no_return = true
 warn_unreachable = true
+
+[project.scripts]
+paelladoc-server = "paelladoc.ports.input.mcp_server_adapter:main"

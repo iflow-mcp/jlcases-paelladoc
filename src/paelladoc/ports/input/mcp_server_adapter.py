@@ -114,8 +114,6 @@ if __name__ == "__main__":
             logger.info(
                 "Starting PAELLADOC MCP server in STDIO mode via FastMCP mcp.run(transport='stdio')..."
             )
-            logger.debug("Waiting 10 seconds before mcp.run()...")
-            time.sleep(10)  # Add sleep before run
             logger.debug('Attempting mcp.run(transport="stdio")')
             mcp.run(transport="stdio")  # Explicitly request stdio transport
         else:
